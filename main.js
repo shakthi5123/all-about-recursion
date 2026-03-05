@@ -71,3 +71,36 @@ function mergeSort(arr) {
 
    return merge(mergeSort(left), mergeSort(right));
 }
+
+// Big intution rule :
+// Whenever you see an algorithm that:
+// 	1.	Divides the problem in half repeatedly
+// 	2.	Processes all elements at each level
+
+// Your brain should immediately think of 
+//    O(n log n)
+
+//    This pattern appears in:
+// 	•	Merge Sort
+// 	•	Balanced Quick Sort
+// 	•	Heap Sort
+// 	•	Many divide-and-conquer algorithms
+
+// Before writing merge sort code, you must understand how recursion actually runs in memory (the recursion stack).
+// This is where many people finally say “Oh now I get it.
+// Perfect. Let’s visualize exactly how recursion runs inside the computer using a stack. This will make merge sort finally click.
+
+// Ex: [8, 3, 5, 4]
+// Think of recursion like a stack of plates.
+// Every function call is a new plate added on top.
+
+// We now understand:
+
+// • Big-O intuition
+// • Linear vs logarithmic growth
+// • Binary search deeply
+// • Recursion intuition
+// • Merge sort mechanics
+// • Why merge sort is O(n log n)
+
+// That’s a very strong algorithm foundation.
